@@ -2,19 +2,19 @@
 
 # Latest air quality in 10 Indian cities
 
-Updated 04 Dec 2026, 08:03 IST by the daily pipeline run.
+Updated 05 Dec 2026, 15:17 IST by the daily pipeline run.
 
 | # | City | Date (IST) | AQI | Category | Main pollutant | PM2.5 24h (µg/m³) | PM10 24h (µg/m³) |
 | --: | --- | --- | --: | --- | --- | --: | --: |
-| 1 | Lucknow | 2026-12-03 | **343** | Very Poor | PM2.5 | 175.71 | 180.05 |
-| 2 | Delhi | 2026-12-03 | **326** | Very Poor | PM2.5 | 153.33 | 155.98 |
-| 3 | Kolkata | 2026-12-03 | **311** | Very Poor | PM2.5 | 133.69 | 136.17 |
-| 4 | Mumbai | 2026-12-03 | **310** | Very Poor | O3 | 53.81 | 54.99 |
-| 5 | Jaipur | 2026-12-03 | **218** | Poor | PM2.5 | 95.89 | 97.9 |
-| 6 | Ahmedabad | 2026-12-03 | **174** | Moderate | O3 | 54.24 | 54.99 |
-| 7 | Pune | 2026-12-03 | **134** | Moderate | O3 | 20.77 | 21.4 |
-| 8 | Hyderabad | 2026-12-03 | **104** | Moderate | O3 | 18.88 | 21.79 |
-| 9 | Bengaluru | 2026-12-03 | **94** | Satisfactory | O3 | 8.38 | 10.38 |
-| 10 | Chennai | 2026-12-03 | **91** | Satisfactory | O3 | 15.9 | 23.66 |
+| 1 | Kolkata | 2026-12-04 | **327** | Very Poor | PM2.5 | 155.01 | 158.1 |
+| 2 | Mumbai | 2026-12-04 | **322** | Very Poor | O3 | 57.51 | 58.86 |
+| 3 | Delhi | 2026-12-04 | **308** | Very Poor | PM2.5 | 129.93 | 131.13 |
+| 4 | Lucknow | 2026-12-04 | **306** | Very Poor | PM2.5 | 127.31 | 128.43 |
+| 5 | Ahmedabad | 2026-12-04 | **186** | Moderate | O3 | 47.66 | 48.39 |
+| 6 | Jaipur | 2026-12-04 | **161** | Moderate | PM2.5 | 78.6 | 79.67 |
+| 7 | Hyderabad | 2026-12-04 | **141** | Moderate | O3 | 25.58 | 28.36 |
+| 8 | Pune | 2026-12-04 | **135** | Moderate | O3 | 18.75 | 20.2 |
+| 9 | Chennai | 2026-12-04 | **100** | Satisfactory | O3 | 23.23 | 30.88 |
+| 10 | Bengaluru | 2026-12-04 | **94** | Satisfactory | O3 | 11.5 | 13.92 |
 
 AQI follows CPCB's National AQI method on modelled CAMS data (via Open-Meteo), not CPCB ground-station readings.
